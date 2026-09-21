@@ -4,7 +4,7 @@ Tags: contact form, form builder, forms, drag and drop, file upload
 Requires at least: 5.8
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -31,7 +31,7 @@ a paid upgrade, and it does not cap forms, fields, or entries.
 **What this is not**
 
 The free plugin does not include payment processing (Stripe) or Mailchimp sync;
-those are available in a separate, optional paid version sold by the plugin author. It also
+those, and AI-assisted form building, come with an optional paid upgrade available from within the plugin. It also
 has no Salesforce or HubSpot integrations. Petal Forms is built for people who just
 want a solid, unrestricted form builder.
 
@@ -46,7 +46,7 @@ want a solid, unrestricted form builder.
 
 = Does this cost anything? =
 
-The plugin is free, with no caps on forms, fields or entries. An optional paid version, sold separately, adds Stripe payments and Mailchimp sync; nothing described above requires it.
+The plugin is free, with no caps on forms, fields or entries. An optional paid upgrade adds Stripe payments, Mailchimp sync and AI-assisted form building (using the AI provider connected in WordPress 7.0 or later); nothing described above requires it.
 
 = Where are entries stored? =
 
@@ -66,6 +66,10 @@ When enabled, on every form submission the visitor's reCAPTCHA response token an
 
 This service is provided by Google: [Terms of Service](https://policies.google.com/terms), [Privacy Policy](https://policies.google.com/privacy).
 
+This plugin includes the Freemius SDK, which handles optional licensing and upgrades. On activation you may be asked to opt in to sharing basic usage data; nothing is sent to Freemius unless you choose to opt in, and the plugin works fully if you skip it. If you opt in, Freemius receives your name, email address, site URL and WordPress/plugin/PHP version details.
+
+This service is provided by Freemius: [Terms of Service](https://freemius.com/terms/), [Privacy Policy](https://freemius.com/privacy/).
+
 == Screenshots ==
 
 1. All Forms — every form you've built, at a glance, with entry counts and shortcodes.
@@ -74,6 +78,9 @@ This service is provided by Google: [Terms of Service](https://policies.google.c
 4. The finished form on the front end — clean, unstyled-by-default, and ready to match your theme.
 
 == Changelog ==
+
+= 1.0.2 =
+* Adds an optional upgrade path to the paid version (Stripe payments, Mailchimp sync) through the Freemius SDK. Nothing changes for the free features, and no data is sent to Freemius unless you opt in.
 
 = 1.0.1 =
 * Clearer readme, tags and screenshots.
