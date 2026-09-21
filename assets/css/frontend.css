@@ -1,0 +1,124 @@
+.petalforms-form {
+	max-width: 600px;
+}
+
+.petalforms-field {
+	margin-bottom: 18px;
+}
+
+.petalforms-field label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 6px;
+}
+
+.petalforms-required {
+	color: #c00;
+}
+
+.petalforms-field input[type="text"],
+.petalforms-field input[type="email"],
+.petalforms-field input[type="tel"],
+.petalforms-field input[type="number"],
+.petalforms-field input[type="date"],
+.petalforms-field input[type="time"],
+.petalforms-field input[type="file"],
+.petalforms-field select,
+.petalforms-field textarea {
+	width: 100%;
+	max-width: 100%;
+	box-sizing: border-box;
+	padding: 8px 10px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	font-size: 15px;
+}
+
+.petalforms-choices {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.petalforms-choice {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-weight: 400 !important;
+}
+
+.petalforms-field.has-error input,
+.petalforms-field.has-error select,
+.petalforms-field.has-error textarea {
+	border-color: #c00;
+}
+
+.petalforms-field-error {
+	color: #c00;
+	font-size: 13px;
+	margin-top: 4px;
+}
+
+.petalforms-hp-wrap {
+	position: absolute;
+	left: -9999px;
+	top: -9999px;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}
+
+.petalforms-submit-btn {
+	background: #2271b1;
+	color: #fff;
+	border: none;
+	border-radius: 4px;
+	padding: 10px 22px;
+	font-size: 15px;
+	cursor: pointer;
+}
+.petalforms-submit-btn:hover {
+	background: #135e96;
+}
+.petalforms-submit-btn:disabled {
+	opacity: 0.6;
+	cursor: default;
+}
+
+.petalforms-message {
+	padding: 12px 14px;
+	border-radius: 4px;
+	margin-bottom: 16px;
+}
+.petalforms-message.petalforms-success {
+	background: #edfaef;
+	border: 1px solid #7ad03a;
+	color: #1a531b;
+}
+.petalforms-message.petalforms-error {
+	background: #fbeaea;
+	border: 1px solid #dc3232;
+	color: #7a1414;
+}
+
+.petalforms-stripe-card {
+	padding: 10px 12px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	background: #fff;
+}
+
+.petalforms-stripe-errors {
+	color: #c00;
+	font-size: 13px;
+	margin-top: 6px;
+}
+
+.petalforms-admin-notice {
+	background: #fff8e5;
+	border: 1px solid #e0c67a;
+	color: #6b5100;
+	padding: 8px 12px;
+	border-radius: 4px;
+	font-size: 13px;
+}
