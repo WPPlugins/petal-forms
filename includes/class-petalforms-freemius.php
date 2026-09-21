@@ -44,6 +44,8 @@ if ( ! function_exists( 'petalforms_uninstall_cleanup' ) ) {
 			$wpdb->query( 'DROP TABLE IF EXISTS ' . $wpdb->prefix . 'petalforms_forms' );
 			delete_option( 'petalforms_settings' );
 			delete_option( 'petalforms_db_version' );
+			delete_option( 'petalforms_installed_at' );
+			delete_metadata( 'user', 0, 'petalforms_review_state', '', true );
 		}
 	}
 }

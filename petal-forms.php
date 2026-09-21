@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Petal Forms
  * Description:       A fast, no-upsell drag-and-drop form builder. Unlimited forms, unlimited fields (including Phone & Date), unlimited entries — free.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            Satbir Gandhi
@@ -26,7 +26,7 @@ if ( function_exists( 'petalforms_fs' ) ) {
 	petalforms_fs()->set_basename( true, __FILE__ );
 } else {
 
-	define( 'PETALFORMS_VERSION', '1.0.0' );
+	define( 'PETALFORMS_VERSION', '1.0.1' );
 	define( 'PETALFORMS_PLUGIN_FILE', __FILE__ );
 	define( 'PETALFORMS_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 	define( 'PETALFORMS_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
@@ -46,6 +46,7 @@ if ( function_exists( 'petalforms_fs' ) ) {
 	require_once PETALFORMS_PLUGIN_DIR . 'includes/class-petalforms-public.php';
 	require_once PETALFORMS_PLUGIN_DIR . 'includes/class-petalforms-entries-list-table.php';
 	require_once PETALFORMS_PLUGIN_DIR . 'includes/class-petalforms-admin.php';
+	require_once PETALFORMS_PLUGIN_DIR . 'includes/class-petalforms-review.php';
 
 	register_activation_hook( __FILE__, array( 'PetalForms_DB', 'activate' ) );
 	register_deactivation_hook( __FILE__, array( 'PetalForms_DB', 'deactivate' ) );
@@ -57,6 +58,7 @@ if ( function_exists( 'petalforms_fs' ) ) {
 	 */
 	function petalforms_init() {
 		PetalForms_Public::instance();
+		PetalForms_Review::init();
 
 		if ( is_admin() ) {
 			PetalForms_Admin::instance();

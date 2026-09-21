@@ -4,7 +4,7 @@ Tags: contact form, form builder, forms, drag and drop, file upload
 Requires at least: 5.8
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -74,6 +74,10 @@ This service is provided by Google: [Terms of Service](https://policies.google.c
 4. The finished form on the front end — clean, unstyled-by-default, and ready to match your theme.
 
 == Changelog ==
+
+= 1.0.1 =
+* Clearer readme, tags and screenshots.
+* A single, dismissible review request on Petal Forms screens after a week of use and five entries. "Maybe later" snoozes it for 30 days; "No thanks" ends it.
 
 = 1.0.0 =
 * Initial release.
