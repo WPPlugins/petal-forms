@@ -10,6 +10,21 @@ if ( ! defined( 'ABSPATH' ) ) {
 		<div class="notice notice-success is-dismissible"><p><?php esc_html_e( 'Settings saved.', 'petal-forms' ); ?></p></div>
 	<?php endif; ?>
 
+	<?php if ( ! defined( 'MEADOWPAGES_VERSION' ) ) : ?>
+		<div class="notice notice-info" style="padding:10px 12px; margin:15px 0;">
+			<p style="margin:0;"><?php
+				printf(
+					wp_kses(
+						/* translators: %s: URL to the Meadow Pages plugin listing on WordPress.org */
+						__( 'Also building a landing page? <a href="%s" target="_blank" rel="noopener noreferrer">Meadow Pages</a> is a free WordPress plugin by the same developer &mdash; unlimited pages, no theme conflicts.', 'petal-forms' ),
+						array( 'a' => array( 'href' => array(), 'target' => array(), 'rel' => array() ) )
+					),
+					esc_url( 'https://wordpress.org/plugins/meadow-pages/' )
+				);
+			?></p>
+		</div>
+	<?php endif; ?>
+
 	<form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>">
 		<input type="hidden" name="action" value="petalforms_save_settings">
 		<?php wp_nonce_field( 'petalforms_save_settings' ); ?>

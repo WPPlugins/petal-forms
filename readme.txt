@@ -4,7 +4,7 @@ Tags: contact form, form builder, forms, drag and drop, file upload
 Requires at least: 5.8
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -78,6 +78,9 @@ This service is provided by Freemius: [Terms of Service](https://freemius.com/te
 4. The finished form on the front end — clean, unstyled-by-default, and ready to match your theme.
 
 == Changelog ==
+
+= 1.1.0 =
+* Adds a short note on the settings screen about Meadow Pages, the author's free landing-page plugin. It only appears when Meadow Pages is not installed.
 
 = 1.0.2 =
 * Adds an optional upgrade path to the paid version (Stripe payments, Mailchimp sync) through the Freemius SDK. Nothing changes for the free features, and no data is sent to Freemius unless you opt in.

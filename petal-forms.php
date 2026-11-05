@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Petal Forms
  * Description:       A fast, no-upsell drag-and-drop form builder. Unlimited forms, unlimited fields (including Phone & Date), unlimited entries — free.
- * Version:           1.0.2
+ * Version:           1.1.0
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            Satbir Gandhi
@@ -26,7 +26,7 @@ if ( function_exists( 'petalforms_fs' ) ) {
 	petalforms_fs()->set_basename( true, __FILE__ );
 } else {
 
-	define( 'PETALFORMS_VERSION', '1.0.2' );
+	define( 'PETALFORMS_VERSION', '1.1.0' );
 	define( 'PETALFORMS_PLUGIN_FILE', __FILE__ );
 	define( 'PETALFORMS_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 	define( 'PETALFORMS_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
