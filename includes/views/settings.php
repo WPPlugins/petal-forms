@@ -62,4 +62,23 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 		<?php submit_button( __( 'Save Settings', 'petal-forms' ) ); ?>
 	</form>
+
+	<?php
+	$pro_fs = function_exists( 'petalforms_fs' ) ? petalforms_fs() : null;
+	if ( $pro_fs && ! $pro_fs->is_paying() ) :
+		?>
+		<div class="card" style="max-width:640px; margin-top:20px;">
+			<h2 style="margin-top:0;"><?php esc_html_e( 'Petal Forms Pro', 'petal-forms' ); ?></h2>
+			<p><?php esc_html_e( 'Everything on this screen and in the builder stays free, with no caps. Pro is an optional $19/year add-on for three things:', 'petal-forms' ); ?></p>
+			<ul style="list-style:disc; margin-left:20px;">
+				<li><?php esc_html_e( 'Stripe payments on your forms', 'petal-forms' ); ?></li>
+				<li><?php esc_html_e( 'Mailchimp sync for new entries', 'petal-forms' ); ?></li>
+				<li><?php esc_html_e( 'Build with AI: describe a form in a sentence and get a starting set of fields, using the AI provider connected in WordPress 7.0 or later (only your description is sent, never entries)', 'petal-forms' ); ?></li>
+			</ul>
+			<p>
+				<a class="button" href="<?php echo esc_url( $pro_fs->get_upgrade_url() ); ?>"><?php esc_html_e( 'See Pro plans', 'petal-forms' ); ?></a>
+				<span class="description" style="margin-left:8px;"><?php esc_html_e( '7-day free trial available.', 'petal-forms' ); ?></span>
+			</p>
+		</div>
+	<?php endif; ?>
 </div>
